@@ -1,0 +1,13 @@
+route_id,route_name,from_stop,to_stop,km,fare_band,updated_at
+RT01,Ikeja - Yaba,Ikeja,Yaba,14,A,2025-11-03 09:00:00
+RT02,Oshodi - Lekki,Oshodi,Lekki,27,B,2025-11-03 09:00:00
+RT03,Yaba - Ajah,Yaba,Ajah,31,B,2025-11-03 09:00:00
+RT04,Ikorodu - CMS,Ikorodu,CMS,36,C,2025-11-03 09:00:00
+RT05,Agege - Obalende,Agege,Obalende,29,B,2025-11-03 09:00:00
+RT06,Berger - Festac,Berger,Festac,30,B,2025-11-03 09:00:00
+RT07,Surulere - Lekki,Surulere,Lekki,21,B,2026-05-01 00:00:00
+RT08,Ikeja - Epe,Ikeja,Epe,78,C,2025-11-03 09:00:00
+RT09,Mile 2 - Badagry,Mile 2,Badagry,47,C,2025-11-03 09:00:00
+RT10,Oshodi - Yaba,Oshodi,Yaba,9,A,2025-11-03 09:00:00
+RT11,Ajah - Epe,Ajah,Epe,42,B,2025-11-03 09:00:00
+RT12,Festac - CMS,Festac,CMS,19,A,2025-11-03 09:00:00

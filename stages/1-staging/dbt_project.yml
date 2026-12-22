@@ -1,0 +1,14 @@
+name: delivery
+version: "1.0.0"
+profile: delivery
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+models:
+  delivery:
+    staging:
+      +materialized: view

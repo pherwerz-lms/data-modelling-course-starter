@@ -1,0 +1,10 @@
+sources:
+  - name: raw
+    schema: raw
+    description: The files of the delivery company, loaded as text.
+    tables:
+      - name: customers
+      - name: products
+      - name: riders
+      - name: orders
+      - name: order_lines

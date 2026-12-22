@@ -1,0 +1,8 @@
+delivery:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: delivery.duckdb
+      schema: analytics
+      threads: 4

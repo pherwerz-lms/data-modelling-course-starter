@@ -1,0 +1,16 @@
+delivery:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: delivery.duckdb
+      schema: analytics
+      threads: 4
+    bigquery:
+      type: bigquery
+      method: oauth
+      project: "{{ env_var('BQ_PROJECT', 'no-project') }}"
+      dataset: analytics
+      location: "{{ env_var('BQ_LOCATION', 'EU') }}"
+      maximum_bytes_billed: 1000000000
+      threads: 4

@@ -1,0 +1,7 @@
+data/
+warehouse.duckdb*
+target/
+logs/
+.venv/
+__pycache__/
+.user.yml

@@ -1,0 +1,95 @@
+id,name,cat,price
+P001,Jollof rice,Rice,2550.00
+P002,Fried rice,Rice,2300.00
+P003,Coconut rice,Rice,4400.00
+P004, Ofada rice and sauce ,Rice,4000.00
+P005,White rice and stew,RICE,2450.00
+P006,"Jollof rice, large",Rice,4300.00
+P007,"Fried rice, large",Rice,2400.00
+P008,Party jollof tray,Rice,5100.00
+P009,Rice and beans,Rice,4600.00
+P010,Native rice,Rice,2450.00
+P011,Basmati and curry,Rice,2500.00
+P012,Rice and turkey ,Rice,4750.00
+P013,Egusi soup,Soups,5650.00
+P014,Okra soup,SOUPS,4100.00
+P015,Ogbono soup,Soups,3550.00
+P016,Efo riro,Soups,2600.00
+P017,Bitterleaf soup,Soups,3200.00
+P018,Afang soup,Soups,4550.00
+P019,Banga soup,Soups,5450.00
+P020,Oha soup,Soups,5850.00
+P021,Edikaikong,Soups,5050.00
+P022,"Pepper soup, goat",Soups,4100.00
+P023,"Pepper soup, catfish",SOUPS,5100.00
+P024,Nsala soup,Soups,4450.00
+P025,Pounded yam,Swallow,1150.00
+P026,Eba,Swallow,550.00
+P027, Amala,Swallow,750.00
+P028,Fufu,Swallow,1400.00
+P029,Semo,Swallow,1250.00
+P030,Wheat swallow,Swallow,700.00
+P031,Tuwo shinkafa,Swallow,1500.00
+P032,Starch,SWALLOW,1200.00
+P033,"Suya, beef",Grills,4950.00
+P034,"Suya, chicken",Grills,4950.00
+P035,"Suya, ram",Grills,4700.00
+P036,Grilled catfish,Grills,6300.00
+P037,Grilled croaker,Grills,11950.00
+P038,Asun,Grills,6400.00
+P039,Grilled turkey,Grills,11300.00
+P040,Half chicken,Grills,4600.00
+P041,Whole chicken  ,GRILLS,6900.00
+P042,Kilishi,Grills,11150.00
+P043,Gizdodo,Grills,7800.00
+P044,Nkwobi,Grills,4050.00
+P045,Meat pie,Snacks,650.00
+P046,Chicken pie,Snacks,2350.00
+P047,Puff-puff,Snacks,1300.00
+P048,Akara,Snacks,1550.00
+P049,Moi moi,Snacks,2350.00
+P050,Chin chin,SNACKS,2200.00
+P051,Plantain chips,Snacks,1800.00
+P052,Sausage roll,Snacks,2300.00
+P053,Egg roll,Snacks,650.00
+P054,Buns,Snacks,550.00
+P055,"Samosa, box of six",Snacks,750.00
+P056,"Spring rolls, box of six",Snacks,2350.00
+P057,Boli,Snacks,850.00
+P058, Roasted corn,Snacks,1450.00
+P059,Zobo,DRINKS,2050.00
+P060,Kunu,Drinks,1550.00
+P061,Chapman,Drinks,1600.00
+P062,Tiger nut drink,Drinks,1050.00
+P063,"Water, 75 cl",Drinks,500.00
+P064,"Water, 1.5 l",Drinks,1000.00
+P065,Malt drink,Drinks,1850.00
+P066,Orange juice,Drinks,650.00
+P067,Pineapple juice,Drinks,1950.00
+P068,Watermelon juice,DRINKS,700.00
+P069,Iced tea,Drinks,1050.00
+P070,Yoghurt drink,Drinks,1150.00
+P071,"Smoothie, mango ",Drinks,750.00
+P072,"Smoothie, banana",Drinks,1600.00
+P073,Yam and egg,Breakfast,1900.00
+P074,Akara and pap,Breakfast,3350.00
+P075,Bread and egg,Breakfast,1850.00
+P076,Beans and plantain,Breakfast,2400.00
+P077,Pancakes,BREAKFAST,1400.00
+P078,Toast and tea,Breakfast,2400.00
+P079,Oats,Breakfast,3550.00
+P080,Indomie and egg,Breakfast,2400.00
+P081,Omelette,Breakfast,3750.00
+P082,Custard and akara,Breakfast,2400.00
+P083,Fried plantain,Sides,700.00
+P084,Coleslaw,Sides,1050.00
+P085,Boiled egg,Sides,1200.00
+P086,Extra beef,SIDES,2400.00
+P087,Extra chicken,Sides,550.00
+P088,Extra fish,Sides,2150.00
+P089,Extra stew,Sides,1000.00
+P090,Salad,Sides,1000.00
+P091,Chips,Sides,450.00
+P092,Yam chips,Sides,1400.00
+P093,Sweet potato chips,Sides,600.00
+P094,Ponmo,Sides,500.00
