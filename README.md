@@ -15,3 +15,7 @@ These files belong to the course "Data engineering 1: Modelling and warehouses" 
 | `SHA256SUMS.txt` | the fingerprints of all data files |
 
 You need Python 3.13, `duckdb==2.0.1`, `duckdb-cli==2.0.1` and `dbt==2.0.20`. Lesson "Setting up: DuckDB and the course data" shows how to install them.
+
+## Licence
+
+The code and the invented data in this repository are under the MIT licence: see `LICENSE`. You may copy, change and publish them, as long as the notice stays.
